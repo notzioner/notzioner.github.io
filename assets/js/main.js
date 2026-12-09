@@ -106,6 +106,7 @@
 
 // -- DESIGN --      
     // -- Logo Layout --
+    { src: 'assets/illustration/[I-2026]_Yearbook-Theme.png', type: 'image', category: 'illustration', title: 'Yearbook Theme 2027 Draft (2026)' },
     { src: 'assets/illustration/[I-2026]_STEP.PNG', type: 'image', category: 'illustration', title: 'STEP Dancers (2026)' },
     { src: 'assets/illustration/[I-2026]_Veritas.PNG', type: 'image', category: 'illustration', title: 'Veritas (2026)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS.png', type: 'image', category: 'illustration', title: '125th UDAYS (2026)' },
