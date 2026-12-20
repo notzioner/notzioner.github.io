@@ -180,11 +180,11 @@
     { src: 'assets/illustration/[I-2021]_Sara.png', type: 'image', category: 'illustration', title: 'Sara (2021)' },
       
 // -- PRODUCTION --
-    { src: 'assets/graphic/[G-2026]_Padayon.PNG', type: 'image', category: 'illustration', title: '"Padayon" Animated Short Fllm Poster (2026)' },
-    { src: 'assets/graphic/[G-2026]_LOST.PNG', type: 'image', category: 'illustration', title: '"LOST: The Last Watcher" Game Poster (2026)' },
-    { src: 'assets/graphic/[G-2026]_LOST-UI.png', type: 'image', category: 'illustration', title: '"LOST: The Last Watcher" Game UI (2026)' },
-    { src: 'assets/graphicn/[G-2025]_Islaline-UI.png', type: 'image', category: 'illustration', title: '"Islaline" Game UI (2025)' },
-    { src: 'assets/graphic/[G-2026]_Narcissus & Echo.PNG', type: 'image', category: 'graphic', title: '"Narcissus & Echo" Short Film Poster (2025)' }, 
+    { src: 'assets/graphic/[G-2026]_Padayon.PNG', type: 'image', category: 'graphic', title: '"Padayon" Animation Fllm Poster (2026)' },
+    { src: 'assets/graphic/[G-2026]_LOST.PNG', type: 'image', category: 'graphic', title: '"LOST: The Last Watcher" Game Poster (2026)' },
+    { src: 'assets/graphic/[G-2026]_LOST-UI.png', type: 'image', category: 'graphic', title: '"LOST: The Last Watcher" Game UI (2026)' },
+    { src: 'assets/graphicn/[G-2025]_Islaline-UI.png', type: 'image', category: 'graphic', title: '"Islaline" Game UI (2025)' },
+    { src: 'assets/graphic/[G-2026]_Narcissus & Echo.PNG', type: 'image', category: 'graphic', title: '"Narcissus & Echo" Mythological Film Poster (2025)' }, 
       
 // -- ANIMATION --
     // -- Blender & SFM --
