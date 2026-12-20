@@ -106,7 +106,6 @@
 
 // -- DESIGN --      
     // -- Logo Layout --
-    { src: 'assets/illustration/[I-2026]_Yearbook-Theme.png', type: 'image', category: 'illustration', title: 'Yearbook Theme 2027 Draft (2026)' },
     { src: 'assets/illustration/[I-2026]_STEP.PNG', type: 'image', category: 'illustration', title: 'STEP Dancers (2026)' },
     { src: 'assets/illustration/[I-2026]_Veritas.PNG', type: 'image', category: 'illustration', title: 'Veritas (2026)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS.png', type: 'image', category: 'illustration', title: '125th UDAYS (2026)' },
@@ -122,6 +121,7 @@
     { src: 'assets/illustration/[I-2025]_UCS-Org-Shirt.png', type: 'image', category: 'illustration', title: 'UCS Org. Shirt (2025)' },
       
     // -- PubMat & Posters --
+    { src: 'assets/illustration/[I-2026]_Yearbook-Theme.png', type: 'image', category: 'illustration', title: 'Yearbook Theme 2027 Draft (2026)' },
     { src: 'assets/illustration/[I-2026]_Everwyn-Logo.png', type: 'image', category: 'illustration', title: 'Everwyn Title Screen (2026)' },
     { src: 'assets/illustration/[I-2026]_Everwyn-SDS.png', type: 'image', category: 'illustration', title: 'Everwyn Sigils (2026)' },
     { src: 'assets/illustration/[I-2026]_Zelle-Banner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Banner (2026)' },
@@ -148,7 +148,6 @@
     { src: 'assets/illustration/[I-2026]_125th UDAYS-Medal-Tally.png', type: 'image', category: 'illustration', title: '125th UDAYS Medal Tally (2026)' },
     { src: 'assets/illustration/[I-2025]_124th UDAYS-Medal-Tally.png', type: 'image', category: 'illustration', title: '124th UDAYS Medal Tally (2025)' },
       
-    { src: 'assets/illustration/[I-2026]_Virgin-Mary.PNG', type: 'image', category: 'illustration', title: 'Immaculate Conception (2026)' },
     { src: 'assets/illustration/[I-2025]_Musical-Fest_Invitation.png', type: 'image', category: 'illustration', title: 'Musical Fest (2025)' },
     { src: 'assets/illustration/[I-2025]_Uni-Gala_Invitation.png', type: 'image', category: 'illustration', title: 'University Gala (2025)' },
     { src: 'assets/illustration/[I-2025]_Crossover-Invitation.png', type: 'image', category: 'illustration', title: 'Crossover Invitation (2025)' },
