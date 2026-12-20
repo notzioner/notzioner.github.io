@@ -127,10 +127,6 @@
     { src: 'assets/illustration/[I-2026]_Zelle-Banner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Banner (2026)' },
     { src: 'assets/illustration/[I-2025]_CSUCC-EE.png', type: 'image', category: 'illustration', title: 'CSU-CC Electical Engineers Banner (2025)' },
       
-    { src: 'assets/illustration/[I-2026]_Padayon-Layout.PNG', type: 'image', category: 'illustration', title: 'Padayon Poster (2026)' },
-    { src: 'assets/illustration/[I-2026]_LOST-Layout-2.png', type: 'image', category: 'illustration', title: 'LOST: The Last Watcher Game UI (2026)' },
-    { src: 'assets/illustration/[I-2025]_Islaline-Layout.png', type: 'image', category: 'illustration', title: 'Islaline Game UI (2025)' },
-      
     { src: 'assets/illustration/[I-2026]_Grad-Starter-Pack.PNG', type: 'image', category: 'illustration', title: 'Graduation Starter Pack (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad-Selection.png', type: 'image', category: 'illustration', title: 'Veritas Announcement Sample (2026)' },
     { src: 'assets/illustration/[I-2026]_1st-Meeting.png', type: 'image', category: 'illustration', title: 'Veritas 1st Meeting (2026)' },
@@ -184,12 +180,11 @@
     { src: 'assets/illustration/[I-2021]_Sara.png', type: 'image', category: 'illustration', title: 'Sara (2021)' },
       
 // -- PRODUCTION --
-    { src: 'assets/graphic/[G-2026]_Samyang-Buldak.mp4', type: 'image', category: 'graphic', title: 'Samyang Buldak (2026)' },     
-    { src: 'assets/graphic/[G-2026]_Everyone-Is-Here.mp4', type: 'image', category: 'graphic', title: 'Everyone Is Here (2026)' },      
-    { src: 'assets/graphic/[G-2026]_Lucky-Me.mp4', type: 'image', category: 'graphic', title: 'Lucky-Me Pancit Canton (2026)' },
-    { src: 'assets/graphic/[G-2025]_EMC-Life.mp4', type: 'image', category: 'graphic', title: 'EMC Student Life (2025)' },   
-    { src: 'assets/graphic/[G-2025]_Frostie.mp4', type: 'image', category: 'graphic', title: 'Frostie (2025)' },     
-    { src: 'assets/graphic/[G-2025]_Narcissus-&-Echo.mp4', type: 'image', category: 'graphic', title: 'Narcissus & Echo (2025)' }, 
+    { src: 'assets/graphic/[G-2026]_Padayon.PNG', type: 'image', category: 'illustration', title: '"Padayon" Animated Short Fllm Poster (2026)' },
+    { src: 'assets/graphic/[G-2026]_LOST.PNG', type: 'image', category: 'illustration', title: '"LOST: The Last Watcher" Game Poster (2026)' },
+    { src: 'assets/graphic/[G-2026]_LOST-UI.png', type: 'image', category: 'illustration', title: '"LOST: The Last Watcher" Game UI (2026)' },
+    { src: 'assets/graphicn/[G-2025]_Islaline-UI.png', type: 'image', category: 'illustration', title: '"Islaline" Game UI (2025)' },
+    { src: 'assets/graphic/[G-2026]_Narcissus & Echo.PNG', type: 'image', category: 'graphic', title: '"Narcissus & Echo" Short Film Poster (2025)' }, 
       
 // -- ANIMATION --
     // -- Blender & SFM --
