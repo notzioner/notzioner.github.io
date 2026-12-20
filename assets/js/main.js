@@ -215,7 +215,6 @@
     { src: 'assets/motion/[M-2026]_Space Invaders.mp4', type: 'video', category: 'motion', title: 'Particle World (2026)' },
     { src: 'assets/motion/[M-2026]_OC-Rig.mp4', type: 'video', category: 'motion', title: 'DUIK Angela Rig (2026)' },
     { src: 'assets/motion/[M-2026]_Lip-Sync.mp4', type: 'video', category: 'motion', title: 'Mouth Lip-Sync (2026)' },
-    { src: 'assets/motion/[M-2026]_Timing-n-Spacing.mp4', type: 'video', category: 'motion', title: 'Timing & Spacing (2026)' },
     { src: 'assets/motion/[M-2026]_Head-Turn.mp4', type: 'video', category: 'motion', title: 'Head Turn (2026)' },
     { src: 'assets/motion/[M-2025]_HH Fan Animation.mp4', type: 'video', category: 'motion', title: 'Principles of 2D Animation (2025)' },
     { src: 'assets/motion/[M-2025]_Squash-n-Stretch.mp4', type: 'video', category: 'motion', title: 'Squash & Stretch (2025)' },
