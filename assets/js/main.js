@@ -136,8 +136,8 @@
     { src: 'assets/illustration/[I-2025]_UCS-Bulletin.png', type: 'image', category: 'illustration', title: 'UCS Bulletin Concept (2025)' },
       
     { src: 'assets/illustration/[I-2025]_UCS-Program-Flow.png', type: 'image', category: 'illustration', title: 'UCS General Assembly Program Flow (2025)' },
-    { src: 'assets/illustration/[I-2026]_Theme-Proposal.PNG', type: 'image', category: 'illustration', title: 'Theme Proposal (2026)' },
-    { src: 'assets/illustration/[I-2025]_Theme-Proposal.png', type: 'image', category: 'illustration', title: 'Theme Proposal (2025)' },
+    { src: 'assets/illustration/[I-2026]_Theme-Proposal.PNG', type: 'image', category: 'illustration', title: 'Uriantation Theme Proposal (2026)' },
+    { src: 'assets/illustration/[I-2025]_Theme-Proposal.png', type: 'image', category: 'illustration', title: 'Uriantation Theme Proposal (2025)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS-Banners.png', type: 'image', category: 'illustration', title: 'Banners 125th UDAYS (2026)' },
     { src: 'assets/illustration/[I-2026]_DP-BLASTS_125th-UDAYS.png', type: 'image', category: 'illustration', title: 'DP Blasts 125th UDAYS (2026)' },
     { src: 'assets/illustration/[I-2026]_DP-BLASTS_Uriantation.png', type: 'image', category: 'illustration', title: 'DP Blasts Uriantation (2026)' },
@@ -180,7 +180,7 @@
     { src: 'assets/illustration/[I-2021]_Sara.png', type: 'image', category: 'illustration', title: 'Sara (2021)' },
       
 // -- PRODUCTION --
-    { src: 'assets/graphic/[G-2026]_Padayon.PNG', type: 'image', category: 'graphic', title: '"Padayon" Animation Fllm Poster (2026)' },
+    { src: 'assets/graphic/[G-2026]_Padayon.PNG', type: 'image', category: 'graphic', title: '"Padayon" Animation Film Poster (2026)' },
     { src: 'assets/graphic/[G-2026]_LOST.PNG', type: 'image', category: 'graphic', title: '"LOST: The Last Watcher" Game Poster (2026)' },
     { src: 'assets/graphic/[G-2026]_LOST-UI.png', type: 'image', category: 'graphic', title: '"LOST: The Last Watcher" Game UI (2026)' },
     { src: 'assets/graphicn/[G-2025]_Islaline-UI.png', type: 'image', category: 'graphic', title: '"Islaline" Game UI (2025)' },
