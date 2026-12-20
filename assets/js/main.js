@@ -184,7 +184,7 @@
     { src: 'assets/graphic/[G-2026]_LOST.PNG', type: 'image', category: 'graphic', title: '"LOST: The Last Watcher" Game Poster (2026)' },
     { src: 'assets/graphic/[G-2026]_LOST-UI.png', type: 'image', category: 'graphic', title: '"LOST: The Last Watcher" Game UI (2026)' },
     { src: 'assets/graphic/[G-2025]_Islaline-UI.png', type: 'image', category: 'graphic', title: '"Islaline" Game UI (2025)' },
-    { src: 'assets/graphic/[G-2026]_Narcissus & Echo.PNG', type: 'image', category: 'graphic', title: '"Narcissus & Echo" Teaser Film Poster (2025)' }, 
+    { src: 'assets/graphic/[G-2026]_Narcissus & Echo.PNG', type: 'image', category: 'graphic', title: '"Narcissus & Echo" Myth Film Poster (2025)' }, 
       
 // -- ANIMATION --
     // -- Blender & SFM --
