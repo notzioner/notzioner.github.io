@@ -106,12 +106,16 @@
 
 // -- DESIGN --      
     // -- Logo Layout --
-    { src: 'assets/illustration/[I-2026]_STEP.PNG', type: 'image', category: 'illustration', title: 'STEP Dancers (2026)' },
-    { src: 'assets/illustration/[I-2026]_Veritas.PNG', type: 'image', category: 'illustration', title: 'Veritas (2026)' },
+    { src: 'assets/illustration/[I-2026]_notzioner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Website (2026)' },
+    { src: 'assets/illustration/[I-2026]_STEP.png', type: 'image', category: 'illustration', title: 'STEP Dancers (2026)' },
+    { src: 'assets/illustration/[I-2026]_Veritas.png', type: 'image', category: 'illustration', title: 'Veritas (2026)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS.png', type: 'image', category: 'illustration', title: '125th UDAYS (2026)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS-Medals.png', type: 'image', category: 'illustration', title: '125th UDAYS Medals (2026)' },
-    { src: 'assets/illustration/[I-2025]_BPEDSOC.PNG', type: 'image', category: 'illustration', title: 'FSUU BPED Society (2025)' },
-    { src: 'assets/illustration/[I-2023]_Cafe-Select.PNG', type: 'image', category: 'illustration', title: 'Café Select (2023)' },
+    { src: 'assets/illustration/[I-2025]_BPEDSOC.png', type: 'image', category: 'illustration', title: 'FSUU BPED Society (2025)' },
+    { src: 'assets/illustration/[I-2023]_Cafe-Select.png', type: 'image', category: 'illustration', title: 'Café Select (2023)' },
+    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Banners.png', type: 'image', category: 'illustration', title: 'Banners 125th UDAYS (2026)' },
+    { src: 'assets/illustration/[I-2026]_DP-BLASTS_125th-UDAYS.png', type: 'image', category: 'illustration', title: 'DP Blasts 125th UDAYS (2026)' },
+    { src: 'assets/illustration/[I-2026]_DP-BLASTS_Uriantation.png', type: 'image', category: 'illustration', title: 'DP Blasts Uriantation (2026)' },
       
     // -- Shirt Layout --
     { src: 'assets/illustration/[I-2026]_FSUU-SSG_TypeB-Shirt.png', type: 'image', category: 'illustration', title: 'FSUU-SSG Type B (2026)' },
@@ -126,7 +130,7 @@
     { src: 'assets/illustration/[I-2026]_Everwyn-SDS.png', type: 'image', category: 'illustration', title: 'Everwyn Sigils (2026)' },
     { src: 'assets/illustration/[I-2026]_Zelle-Banner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Banner (2026)' },
     { src: 'assets/illustration/[I-2025]_CSUCC-EE.png', type: 'image', category: 'illustration', title: 'CSU-CC Electical Engineers Banner (2025)' },
-      
+
     { src: 'assets/illustration/[I-2026]_Grad-Starter-Pack.PNG', type: 'image', category: 'illustration', title: 'Graduation Starter Pack (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad-Selection.png', type: 'image', category: 'illustration', title: 'Veritas Announcement Sample (2026)' },
     { src: 'assets/illustration/[I-2026]_Veritas-BDAY.PNG', type: 'image', category: 'illustration', title: 'Veritas Birthday (2026)' },
@@ -139,9 +143,6 @@
     { src: 'assets/illustration/[I-2025]_UCS-Program-Flow.png', type: 'image', category: 'illustration', title: 'UCS General Assembly Program Flow (2025)' },
     { src: 'assets/illustration/[I-2026]_Theme-Proposal.PNG', type: 'image', category: 'illustration', title: 'Uriantation Theme Proposal (2026)' },
     { src: 'assets/illustration/[I-2025]_Theme-Proposal.png', type: 'image', category: 'illustration', title: '124th UDAYS Theme Proposal (2025)' },
-    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Banners.png', type: 'image', category: 'illustration', title: 'Banners 125th UDAYS (2026)' },
-    { src: 'assets/illustration/[I-2026]_DP-BLASTS_125th-UDAYS.png', type: 'image', category: 'illustration', title: 'DP Blasts 125th UDAYS (2026)' },
-    { src: 'assets/illustration/[I-2026]_DP-BLASTS_Uriantation.png', type: 'image', category: 'illustration', title: 'DP Blasts Uriantation (2026)' },
     { src: 'assets/illustration/[I-2026]_125th UDAYS-Medal-Tally.png', type: 'image', category: 'illustration', title: '125th UDAYS Medal Tally (2026)' },
     { src: 'assets/illustration/[I-2025]_124th UDAYS-Medal-Tally.png', type: 'image', category: 'illustration', title: '124th UDAYS Medal Tally (2025)' },
       
