@@ -1,4 +1,4 @@
-// -- NAVIGATION BAR FUNCTION --
+    // -- NAVIGATION BAR FUNCTION --
     function myMenuFunction(){
       var menuBtn = document.getElementById("myNavMenu");
       if(menuBtn.className === "nav-menu"){
@@ -129,6 +129,7 @@
       
     { src: 'assets/illustration/[I-2026]_Grad-Starter-Pack.PNG', type: 'image', category: 'illustration', title: 'Graduation Starter Pack (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad-Selection.png', type: 'image', category: 'illustration', title: 'Veritas Announcement Sample (2026)' },
+    { src: 'assets/illustration/[I-2026]_Veritas-BDAY.PNG', type: 'image', category: 'illustration', title: 'Veritas Birthday (2026)' },
     { src: 'assets/illustration/[I-2026]_1st-Meeting.png', type: 'image', category: 'illustration', title: 'Veritas 1st Meeting (2026)' },
     { src: 'assets/illustration/[I-2025]_Pictorial-Sched.PNG', type: 'image', category: 'illustration', title: 'Veritas Pictorial Schedule (2025)' },
       
@@ -151,7 +152,7 @@
     { src: 'assets/illustration/[I-2025]_BNW.PNG', type: 'image', category: 'illustration', title: 'Buwan ng Wika (2025)' },
     { src: 'assets/illustration/[I-2026]_Grad2.png', type: 'image', category: 'illustration', title: 'FSUU SSG Graduating Officer (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad1.png', type: 'image', category: 'illustration', title: '74th Commencement Exercises (2026)' },
-    { src: 'assets/illustration/[I-2025]_FSUU-SSG-EXEC_HBD.png', type: 'image', category: 'illustration', title: 'FSUU SSG Happy Birthday (2025)' },
+    { src: 'assets/illustration/[I-2025]_FSUU-SSG-EXEC_HBD.png', type: 'image', category: 'illustration', title: 'FSUU SSG Birthday (2025)' },
     { src: 'assets/illustration/[I-2025]_DOI-MYO.png', type: 'image', category: 'illustration', title: 'FSUU SSG DOI Officers (2025)' },
 
     { src: 'assets/illustration/[I-2025]_124th-UDAYS-OC.PNG', type: 'image', category: 'illustration', title: '124th UDAYS Opening Ceremony (2025)' },
@@ -185,7 +186,8 @@
     { src: 'assets/graphic/[G-2026]_LOST-UI.png', type: 'image', category: 'graphic', title: '"LOST: The Last Watcher" Game UI (2026)' },
     { src: 'assets/graphic/[G-2025]_Islaline-UI.png', type: 'image', category: 'graphic', title: '"Islaline" Game UI (2025)' },
     { src: 'assets/graphic/[G-2026]_Narcissus & Echo.PNG', type: 'image', category: 'graphic', title: '"Narcissus & Echo" Myth Film Poster (2025)' }, 
-      
+    { src: 'assets/graphic/[G-2025]_Rizal & Leonor.png', type: 'image', category: 'graphic', title: '"Rizal & Leonor" Musical Film Poster (2025)' },
+
 // -- ANIMATION --
     // -- Blender & SFM --
     { src: 'assets/motion/[M-2026]_Blender-Twisted-Corridor.mp4', type: 'video', category: 'motion', title: 'Twisted Corridor (2026)' },
