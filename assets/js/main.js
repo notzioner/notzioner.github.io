@@ -106,7 +106,8 @@
 
 // -- DESIGN --      
     // -- Logo Layout --
-    { src: 'assets/illustration/[I-2026]_notzioner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Website (2026)' },
+    { src: 'assets/illustration/[I-2026]_emc31-group2.png', type: 'image', category: 'illustration', title: 'Architectural Room Planner (2026)' },
+    { src: 'assets/illustration/[I-2026]_notzioner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Creative Hub (2026)' },
     { src: 'assets/illustration/[I-2026]_STEP.png', type: 'image', category: 'illustration', title: 'STEP Dancers (2026)' },
     { src: 'assets/illustration/[I-2026]_Veritas.png', type: 'image', category: 'illustration', title: 'Veritas (2026)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS.png', type: 'image', category: 'illustration', title: '125th UDAYS (2026)' },
