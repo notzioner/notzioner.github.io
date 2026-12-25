@@ -232,12 +232,11 @@
     { src: 'assets/motion/[M-2026]_Stretch.mp4', type: 'video', category: 'motion', title: 'Stretch (2026)' },
     { src: 'assets/motion/[M-2026]_Space.mp4', type: 'video', category: 'motion', title: 'Space (2026)' },
     { src: 'assets/motion/[M-2026]_CITEC.mp4', type: 'video', category: 'motion', title: 'CITEC (2026)' },
-    { src: 'assets/motion/[M-2026]_Cocktails.mp4', type: 'video', category: 'motion', title: 'Cocktails (2026)' },
     { src: 'assets/motion/[M-2026]_Google.mp4', type: 'video', category: 'motion', title: 'Google (2026)' },
     { src: 'assets/motion/[M-2026]_Fortnite.mp4', type: 'video', category: 'motion', title: 'Fortnite (2026)' },
     { src: 'assets/motion/[M-2026]_Cafe Select.mp4', type: 'video', category: 'motion', title: 'Café Select Ad (2026)' },
     { src: 'assets/motion/[M-2024]_StephFilms.MP4', type: 'video', category: 'motion', title: 'StephFilms (2024)' },
-    { src: 'assets/motion/[M-2024]_Smoochies.mp4', type: 'video', category: 'motion', title: 'Smoochies (2024)' },
+    { src: 'assets/motion/[M-2024]_Smoochies.mp4', type: 'video', category: 'motion', title: 'Smoochies (2023)' },
     { src: 'assets/motion/[M-2023]_B-Lotion-Products.mp4', type: 'video', category: 'motion', title: 'Body Lotion Products (2023)' },
     { src: 'assets/motion/[M-2022]_Copy-Me-Costplay.mp4', type: 'video', category: 'motion', title: 'VAC CMC Contest (2022)' }
   ];
