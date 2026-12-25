@@ -151,8 +151,7 @@
     { src: 'assets/illustration/[I-2025]_Uni-Gala_Invitation.png', type: 'image', category: 'illustration', title: 'University Gala (2025)' },
     { src: 'assets/illustration/[I-2025]_Crossover-Invitation.png', type: 'image', category: 'illustration', title: 'Crossover Invitation (2025)' },
     { src: 'assets/illustration/[I-2026]_BNW.png', type: 'image', category: 'illustration', title: 'Buwan ng Wika (2026)' },
-    { src: 'assets/illustration/[I-2026]_Grad2.png', type: 'image', category: 'illustration', title: 'FSUU SSG Graduating Officer (2026)' },
-    { src: 'assets/illustration/[I-2026]_Grad1.png', type: 'image', category: 'illustration', title: '74th Commencement Exercises (2026)' },
+    { src: 'assets/illustration/[I-2026]_Grad1.png', type: 'image', category: 'illustration', title: 'FSUU SSG Graduating Officers (2026)' },
     { src: 'assets/illustration/[I-2025]_FSUU-SSG-EXEC_HBD.png', type: 'image', category: 'illustration', title: 'FSUU SSG Officer Birthday (2025)' },
     { src: 'assets/illustration/[I-2025]_DOI-MYO.png', type: 'image', category: 'illustration', title: 'FSUU SSG DOI Officers (2025)' },
 
