@@ -151,7 +151,6 @@
     { src: 'assets/illustration/[I-2025]_Uni-Gala_Invitation.png', type: 'image', category: 'illustration', title: 'University Gala (2025)' },
     { src: 'assets/illustration/[I-2025]_Crossover-Invitation.png', type: 'image', category: 'illustration', title: 'Crossover Invitation (2025)' },
     { src: 'assets/illustration/[I-2026]_BNW.png', type: 'image', category: 'illustration', title: 'Buwan ng Wika (2026)' },
-    { src: 'assets/illustration/[I-2025]_BNW.PNG', type: 'image', category: 'illustration', title: 'Buwan ng Wika (2025)' },
     { src: 'assets/illustration/[I-2026]_Grad2.png', type: 'image', category: 'illustration', title: 'FSUU SSG Graduating Officer (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad1.png', type: 'image', category: 'illustration', title: '74th Commencement Exercises (2026)' },
     { src: 'assets/illustration/[I-2025]_FSUU-SSG-EXEC_HBD.png', type: 'image', category: 'illustration', title: 'FSUU SSG Officer Birthday (2025)' },
@@ -199,7 +198,6 @@
     { src: 'assets/motion/[M-2026]_Blender-Isometric-Room-1.png', type: 'video', category: 'motion', title: 'Isometric Room 1 (2026)' },
     { src: 'assets/motion/[M-2020]_Withered.png', type: 'video', category: 'motion', title: 'Withered (2020)' },
     { src: 'assets/motion/[M-2020]_Phantom.png', type: 'video', category: 'motion', title: 'Phantom (2020)' },
-    { src: 'assets/motion/[M-2020]_Sans.png', type: 'video', category: 'motion', title: 'Sans (2020)' },
       
     // -- 3D Animation --
     { src: 'assets/motion/[M-2026]_Character Movement.mp4', type: 'video', category: 'motion', title: 'Principles of 3D Animation (2026)' },
@@ -236,7 +234,6 @@
     { src: 'assets/motion/[M-2026]_Fortnite.mp4', type: 'video', category: 'motion', title: 'Fortnite (2026)' },
     { src: 'assets/motion/[M-2026]_Cafe Select.mp4', type: 'video', category: 'motion', title: 'Café Select Ad (2026)' },
     { src: 'assets/motion/[M-2024]_StephFilms.MP4', type: 'video', category: 'motion', title: 'StephFilms (2024)' },
-    { src: 'assets/motion/[M-2024]_Smoochies.mp4', type: 'video', category: 'motion', title: 'Smoochies (2023)' },
     { src: 'assets/motion/[M-2023]_B-Lotion-Products.mp4', type: 'video', category: 'motion', title: 'Body Lotion Products (2023)' },
     { src: 'assets/motion/[M-2022]_Copy-Me-Costplay.mp4', type: 'video', category: 'motion', title: 'VAC CMC Contest (2022)' }
   ];
