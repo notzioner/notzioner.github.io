@@ -106,20 +106,20 @@
 
 // -- DESIGN --      
     // -- Logo Layout --
-    { src: 'assets/illustration/[I-2026]_emc31-group2.png', type: 'image', category: 'illustration', title: 'Architectural Room Planner (2026)' },
-    { src: 'assets/illustration/[I-2026]_notzioner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Creative Hub (2026)' },
+    { src: 'assets/illustration/[I-2026]_emc31-group2.png', type: 'image', category: 'illustration', title: 'Architectural Room Planner Website (2026)' },
+    { src: 'assets/illustration/[I-2026]_notzioner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Creative Hub Website (2026)' },
     { src: 'assets/illustration/[I-2026]_STEP.png', type: 'image', category: 'illustration', title: 'STEP Dancers (2026)' },
-    { src: 'assets/illustration/[I-2026]_Veritas.png', type: 'image', category: 'illustration', title: 'Veritas (2026)' },
-    { src: 'assets/illustration/[I-2026]_125th-UDAYS.png', type: 'image', category: 'illustration', title: '125th UDAYS (2026)' },
-    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Medals.png', type: 'image', category: 'illustration', title: '125th UDAYS Medals (2026)' },
+    { src: 'assets/illustration/[I-2026]_Veritas.png', type: 'image', category: 'illustration', title: 'Veritas Graduation Publication (2026)' },
+    { src: 'assets/illustration/[I-2026]_125th-UDAYS.png', type: 'image', category: 'illustration', title: 'FSUU 125th UDAYS (2026)' },
+    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Medals.png', type: 'image', category: 'illustration', title: 'FSUU 125th UDAYS Medals (2026)' },
     { src: 'assets/illustration/[I-2025]_BPEDSOC.png', type: 'image', category: 'illustration', title: 'FSUU BPED Society (2025)' },
     { src: 'assets/illustration/[I-2023]_Cafe-Select.png', type: 'image', category: 'illustration', title: 'Café Select (2023)' },
-    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Banners.png', type: 'image', category: 'illustration', title: 'Banners 125th UDAYS (2026)' },
-    { src: 'assets/illustration/[I-2026]_DP-BLASTS_125th-UDAYS.png', type: 'image', category: 'illustration', title: 'DP Blasts 125th UDAYS (2026)' },
+    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Banners.png', type: 'image', category: 'illustration', title: 'Banners FSUU 125th UDAYS (2026)' },
+    { src: 'assets/illustration/[I-2026]_DP-BLASTS_125th-UDAYS.png', type: 'image', category: 'illustration', title: 'DP Blasts FSUU 125th UDAYS (2026)' },
     { src: 'assets/illustration/[I-2026]_DP-BLASTS_Uriantation.png', type: 'image', category: 'illustration', title: 'DP Blasts Uriantation (2026)' },
       
     // -- Shirt Layout --
-    { src: 'assets/illustration/[I-2026]_FSUU-SSG_TypeB-Shirt.png', type: 'image', category: 'illustration', title: 'FSUU-SSG Type B (2026)' },
+    { src: 'assets/illustration/[I-2026]_FSUU-SSG_TypeB-Shirt.png', type: 'image', category: 'illustration', title: 'FSUU-SSG B-Org. Shirt (2026)' },
     { src: 'assets/illustration/[I-2025]_THMP-Org-Shirt.png', type: 'image', category: 'illustration', title: 'FSUU THMP-LSG Org. Shirt (2025)' },
     { src: 'assets/illustration/[I-2025]_CSP-Days_C2-Shirt.png', type: 'image', category: 'illustration', title: 'FSUU CSP DAYS Cluster 2 Jersey (2025)' },
     { src: 'assets/illustration/[I-2025]_FSUU-DC_Org-Shirt.png', type: 'image', category: 'illustration', title: 'FSUU DC Org. Shirt (2025)' },
@@ -139,21 +139,20 @@
     { src: 'assets/illustration/[I-2026]_Executive-Bulletin.png', type: 'image', category: 'illustration', title: 'FSUU SSG Bulletin Concept (2026)' },
     { src: 'assets/illustration/[I-2025]_UCS-Bulletin.png', type: 'image', category: 'illustration', title: 'UCS Bulletin Concept (2025)' },
       
-    { src: 'assets/illustration/[I-2025]_UCS-Program-Flow.png', type: 'image', category: 'illustration', title: 'UCS General Assembly Program Flow (2025)' },
     { src: 'assets/illustration/[I-2026]_Theme-Proposal.PNG', type: 'image', category: 'illustration', title: 'Uriantation Theme Proposal (2026)' },
     { src: 'assets/illustration/[I-2025]_Theme-Proposal.png', type: 'image', category: 'illustration', title: '124th UDAYS Theme Proposal (2025)' },
     { src: 'assets/illustration/[I-2026]_125th UDAYS-Medal-Tally.png', type: 'image', category: 'illustration', title: '125th UDAYS Medal Tally (2026)' },
     { src: 'assets/illustration/[I-2025]_124th UDAYS-Medal-Tally.png', type: 'image', category: 'illustration', title: '124th UDAYS Medal Tally (2025)' },
       
-    { src: 'assets/illustration/[I-2025]_Musical-Fest_Invitation.png', type: 'image', category: 'illustration', title: 'Musical Fest (2025)' },
-    { src: 'assets/illustration/[I-2025]_Uni-Gala_Invitation.png', type: 'image', category: 'illustration', title: 'University Gala (2025)' },
-    { src: 'assets/illustration/[I-2025]_Crossover-Invitation.png', type: 'image', category: 'illustration', title: 'Crossover Invitation (2025)' },
-    { src: 'assets/illustration/[I-2026]_BNW.png', type: 'image', category: 'illustration', title: 'Buwan ng Wika (2026)' },
+    { src: 'assets/illustration/[I-2025]_Musical-Fest_Invitation.png', type: 'image', category: 'illustration', title: 'FSUU Musical Fest (2025)' },
+    { src: 'assets/illustration/[I-2025]_Uni-Gala_Invitation.png', type: 'image', category: 'illustration', title: 'FSUU University Gala (2025)' },
+    { src: 'assets/illustration/[I-2025]_Crossover-Invitation.png', type: 'image', category: 'illustration', title: 'FSUU Crossover (2025)' },
+    { src: 'assets/illustration/[I-2026]_BNW.png', type: 'image', category: 'illustration', title: 'FSUU Buwan ng Wika (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad1.png', type: 'image', category: 'illustration', title: 'FSUU SSG Graduating Officers (2026)' },
     { src: 'assets/illustration/[I-2025]_FSUU-SSG-EXEC_HBD.png', type: 'image', category: 'illustration', title: 'FSUU SSG Officer Birthday (2025)' },
     { src: 'assets/illustration/[I-2025]_DOI-MYO.png', type: 'image', category: 'illustration', title: 'FSUU SSG DOI Officers (2025)' },
 
-    { src: 'assets/illustration/[I-2025]_124th-UDAYS-OC.PNG', type: 'image', category: 'illustration', title: '124th UDAYS Opening Ceremony (2025)' },
+    { src: 'assets/illustration/[I-2025]_124th-UDAYS-OC.PNG', type: 'image', category: 'illustration', title: 'FSUU 124th UDAYS Opening Ceremony (2025)' },
     { src: 'assets/illustration/[I-2025]_Pasundayag.PNG', type: 'image', category: 'illustration', title: 'Pasundayag (2025)' },
     { src: 'assets/illustration/[I-2025]_Lens-Ready.png', type: 'image', category: 'illustration', title: 'Lens Ready (2025)' },
     { src: 'assets/illustration/[I-2025]_Join-The-Pub.png', type: 'image', category: 'illustration', title: 'Join The Pub (2025)' },
@@ -162,15 +161,15 @@
     // -- Illustration --
     { src: 'assets/illustration/[I-2026]_Yearbook-Theme.png', type: 'image', category: 'illustration', title: 'Yearbook Theme 2027 Proposal (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad-Starter-Pack.PNG', type: 'image', category: 'illustration', title: 'Graduation Starter Pack (2026)' },
-    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: '125th UDAYS Invitation (2026)' },
+    { src: 'assets/illustration/[I-2026]_125th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: 'FSUU 125th UDAYS (2026)' },
     { src: 'assets/illustration/[I-2026]_Pride-Month.png', type: 'image', category: 'illustration', title: 'Pride Month (2026)' },
     { src: 'assets/illustration/[I-2026]_CLAYGO.png', type: 'image', category: 'illustration', title: 'CLAYGO (2026)' },
-    { src: 'assets/illustration/[I-2025]_124th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: '124th UDAYS Invitation (2025)' },
+    { src: 'assets/illustration/[I-2025]_124th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: 'FSUU 124th UDAYS (2025)' },
     { src: 'assets/illustration/[I-2025]_Back2School.png', type: 'image', category: 'illustration', title: 'Back to School (2025)' },
     { src: 'assets/illustration/[I-2025]_Pride-Month.png', type: 'image', category: 'illustration', title: 'Pride Month (2025)' },
     { src: 'assets/illustration/[I-2025]_Zelle.PNG', type: 'image', category: 'illustration', title: 'Miss Zelle (2025)' },
-    { src: 'assets/illustration/[I-2025]_SBG.png', type: 'image', category: 'illustration', title: 'Senator Bong Go (2025)' },
-    { src: 'assets/illustration/[I-2025]_Papyrus.png', type: 'image', category: 'illustration', title: 'Papyrus (2025)' },
+    { src: 'assets/illustration/[I-2025]_SBG.png', type: 'image', category: 'illustration', title: 'SBG (2025)' },
+    { src: 'assets/illustration/[I-2025]_Papyrus.png', type: 'image', category: 'illustration', title: 'Exam Week (2025)' },
     { src: 'assets/illustration/[I-2024]_FPRRD.png', type: 'image', category: 'illustration', title: 'FPRRD (2024)' },
     { src: 'assets/illustration/[I-2021]_ToxicPioner.png', type: 'image', category: 'illustration', title: 'ToxicPioner (2021)' },
       
@@ -195,7 +194,7 @@
     { src: 'assets/motion/[M-2020]_Phantom.png', type: 'video', category: 'motion', title: 'Phantoms (2020)' },
       
     // -- 3D Animation --
-    { src: 'assets/motion/[M-2026]_Character Movement.mp4', type: 'video', category: 'motion', title: 'Principles of 3D Animation (2026)' },
+    { src: 'assets/motion/[M-2026]_Character Movement.mp4', type: 'video', category: 'motion', title: 'Principles of 3D (2026)' },
     { src: 'assets/motion/[M-2026]_Single Punch.mp4', type: 'video', category: 'motion', title: 'Single Punch (2026)' },
     { src: 'assets/motion/[M-2026]_Walk Cycle.mp4', type: 'video', category: 'motion', title: 'Walk Cycle (2026)' },
     { src: 'assets/motion/[M-2026]_Shift Weight.mp4', type: 'video', category: 'motion', title: 'Shift Weight (2026)' },
@@ -211,15 +210,15 @@
     { src: 'assets/motion/[M-2026]_OC-Rig.mp4', type: 'video', category: 'motion', title: 'DUIK Angela Rig (2026)' },
     { src: 'assets/motion/[M-2026]_Lip-Sync.mp4', type: 'video', category: 'motion', title: 'Mouth Lip-Sync (2026)' },
     { src: 'assets/motion/[M-2026]_Head-Turn.mp4', type: 'video', category: 'motion', title: 'Head Turn (2026)' },
-    { src: 'assets/motion/[M-2025]_HH Fan Animation.mp4', type: 'video', category: 'motion', title: 'Principles of 2D Animation (2025)' },
+    { src: 'assets/motion/[M-2025]_HH Fan Animation.mp4', type: 'video', category: 'motion', title: 'Principles of 2D (2025)' },
     { src: 'assets/motion/[M-2025]_Squash-n-Stretch.mp4', type: 'video', category: 'motion', title: 'Squash & Stretch (2025)' },
     { src: 'assets/motion/[M-2025]_Straight_Ahead.mp4', type: 'video', category: 'motion', title: 'Straight Ahead (2025)' },
     { src: 'assets/motion/[M-2025]_Pose-to-Pose.mp4', type: 'video', category: 'motion', title: 'Pose-to-Pose (2025)' },
     { src: 'assets/motion/[M-2025]_Bouncing-Ball.mp4', type: 'video', category: 'motion', title: 'Bouncing Ball (2025)' },
 
     // -- LED Backdrop --
-    { src: 'assets/motion/[M-2025]_124th-UDAYS-Mass-Demo-LED.mp4', type: 'video', category: 'motion', title: '124th UDAYS College Mass Demo LED (2025)' },
-    { src: 'assets/motion/[M-2025]_124th-UDAYS-Opening-Ceremonies-LED.mp4', type: 'video', category: 'motion', title: '124th UDAYS Opening Ceremony LED (2025)' },
+    { src: 'assets/motion/[M-2025]_124th-UDAYS-Mass-Demo-LED.mp4', type: 'video', category: 'motion', title: 'FSUU 124th UDAYS College Mass Demo LED (2025)' },
+    { src: 'assets/motion/[M-2025]_124th-UDAYS-Opening-Ceremonies-LED.mp4', type: 'video', category: 'motion', title: 'FSUU 124th UDAYS Opening Ceremony LED (2025)' },
       
     // -- MoGraph --
     { src: 'assets/motion/[M-2026]_Stretch.mp4', type: 'video', category: 'motion', title: 'Stretch (2026)' },
