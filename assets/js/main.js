@@ -126,16 +126,14 @@
     { src: 'assets/illustration/[I-2025]_UCS-Org-Shirt.png', type: 'image', category: 'illustration', title: 'UCS Org. Shirt (2025)' },
       
     // -- PubMat & Posters --
-    { src: 'assets/illustration/[I-2026]_Yearbook-Theme.png', type: 'image', category: 'illustration', title: 'Yearbook Theme 2027 Draft (2026)' },
     { src: 'assets/illustration/[I-2026]_Everwyn-Logo.png', type: 'image', category: 'illustration', title: 'Everwyn Title Screen (2026)' },
     { src: 'assets/illustration/[I-2026]_Everwyn-SDS.png', type: 'image', category: 'illustration', title: 'Everwyn Sigils (2026)' },
     { src: 'assets/illustration/[I-2026]_Zelle-Banner.png', type: 'image', category: 'illustration', title: 'Miss Zelle Banner (2026)' },
     { src: 'assets/illustration/[I-2025]_CSUCC-EE.png', type: 'image', category: 'illustration', title: 'CSU-CC Electical Engineers Banner (2025)' },
 
-    { src: 'assets/illustration/[I-2026]_Grad-Starter-Pack.PNG', type: 'image', category: 'illustration', title: 'Graduation Starter Pack (2026)' },
-    { src: 'assets/illustration/[I-2026]_Grad-Selection.png', type: 'image', category: 'illustration', title: 'Veritas Announcement Sample (2026)' },
+    { src: 'assets/illustration/[I-2026]_Grad-Selection.png', type: 'image', category: 'illustration', title: 'Veritas Announcement (2026)' },
     { src: 'assets/illustration/[I-2026]_Veritas-BDAY.PNG', type: 'image', category: 'illustration', title: 'Veritas Officer Birthday (2026)' },
-    { src: 'assets/illustration/[I-2026]_1st-Meeting.png', type: 'image', category: 'illustration', title: 'Veritas 1st Meeting (2026)' },
+    { src: 'assets/illustration/[I-2026]_1st-Meeting.png', type: 'image', category: 'illustration', title: 'Veritas General Assembly (2026)' },
     { src: 'assets/illustration/[I-2025]_Pictorial-Sched.PNG', type: 'image', category: 'illustration', title: 'Veritas Pictorial Schedule (2025)' },
       
     { src: 'assets/illustration/[I-2026]_Executive-Bulletin.png', type: 'image', category: 'illustration', title: 'FSUU SSG Bulletin Concept (2026)' },
@@ -162,21 +160,19 @@
     { src: 'assets/illustration/[I-2025]_TTWE.PNG', type: 'image', category: 'illustration', title: 'FSUU DC Audition (2025)' },
       
     // -- Illustration --
+    { src: 'assets/illustration/[I-2026]_Yearbook-Theme.png', type: 'image', category: 'illustration', title: 'Yearbook Theme 2027 Proposal (2026)' },
+    { src: 'assets/illustration/[I-2026]_Grad-Starter-Pack.PNG', type: 'image', category: 'illustration', title: 'Graduation Starter Pack (2026)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: '125th UDAYS Invitation (2026)' },
     { src: 'assets/illustration/[I-2026]_Pride-Month.png', type: 'image', category: 'illustration', title: 'Pride Month (2026)' },
     { src: 'assets/illustration/[I-2026]_CLAYGO.png', type: 'image', category: 'illustration', title: 'CLAYGO (2026)' },
-    { src: 'assets/illustration/[I-2026]_ANK.PNG', type: 'image', category: 'illustration', title: 'Araw ng Kagitingan (2026)' },
     { src: 'assets/illustration/[I-2025]_124th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: '124th UDAYS Invitation (2025)' },
     { src: 'assets/illustration/[I-2025]_Back2School.png', type: 'image', category: 'illustration', title: 'Back to School (2025)' },
     { src: 'assets/illustration/[I-2025]_Pride-Month.png', type: 'image', category: 'illustration', title: 'Pride Month (2025)' },
     { src: 'assets/illustration/[I-2025]_Zelle.PNG', type: 'image', category: 'illustration', title: 'Miss Zelle (2025)' },
-    { src: 'assets/illustration/[I-2025]_ANK.png', type: 'image', category: 'illustration', title: 'Araw ng Kagitingan (2025)' },
     { src: 'assets/illustration/[I-2025]_SBG.png', type: 'image', category: 'illustration', title: 'Senator Bong Go (2025)' },
     { src: 'assets/illustration/[I-2025]_Papyrus.png', type: 'image', category: 'illustration', title: 'Papyrus (2025)' },
     { src: 'assets/illustration/[I-2024]_FPRRD.png', type: 'image', category: 'illustration', title: 'FPRRD (2024)' },
     { src: 'assets/illustration/[I-2021]_ToxicPioner.png', type: 'image', category: 'illustration', title: 'ToxicPioner (2021)' },
-    { src: 'assets/illustration/[I-2021]_Violet-Gamer.png', type: 'image', category: 'illustration', title: 'Violet Gamer (2021)' },
-    { src: 'assets/illustration/[I-2021]_Sara.png', type: 'image', category: 'illustration', title: 'Sara (2021)' },
       
 // -- PRODUCTION --
     { src: 'assets/graphic/[G-2026]_Padayon.PNG', type: 'image', category: 'graphic', title: '"Padayon" Animated Film (2026)' },
@@ -196,7 +192,7 @@
     { src: 'assets/motion/[M-2026]_Blender-Isometric-Room-1-2.png', type: 'video', category: 'motion', title: 'Isometric Room 2 (2026)' },
     { src: 'assets/motion/[M-2026]_Blender-Isometric-Room-1.png', type: 'video', category: 'motion', title: 'Isometric Room 1 (2026)' },
     { src: 'assets/motion/[M-2020]_Withered.png', type: 'video', category: 'motion', title: 'Withered (2020)' },
-    { src: 'assets/motion/[M-2020]_Phantom.png', type: 'video', category: 'motion', title: 'Phantom (2020)' },
+    { src: 'assets/motion/[M-2020]_Phantom.png', type: 'video', category: 'motion', title: 'Phantoms (2020)' },
       
     // -- 3D Animation --
     { src: 'assets/motion/[M-2026]_Character Movement.mp4', type: 'video', category: 'motion', title: 'Principles of 3D Animation (2026)' },
