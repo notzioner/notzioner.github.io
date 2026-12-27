@@ -179,7 +179,6 @@
     { src: 'assets/graphic/[G-2025]_Islaline-UI.png', type: 'image', category: 'graphic', title: '"Islaline" Game Concept (2025)' },
     { src: 'assets/graphic/[G-2026]_Narcissus & Echo.PNG', type: 'image', category: 'graphic', title: '"Narcissus & Echo" Mythological Film (2025)' }, 
     { src: 'assets/graphic/[G-2025]_Rizal & Leonor.png', type: 'image', category: 'graphic', title: '"Rizal & Leonor" Musical Film (2025)' },
-    { src: 'assets/graphic/[G-2026]_Everyone-is-here.mp4', type: 'image', category: 'graphic', title: 'Everyone is Here (2026)' },
 
 // -- ANIMATION --
     // -- Blender & SFM --
@@ -221,7 +220,8 @@
     { src: 'assets/motion/[M-2025]_124th-UDAYS-Opening-Ceremonies-LED.mp4', type: 'video', category: 'motion', title: 'FSUU 124th UDAYS Opening Ceremony LED (2025)' },
       
     // -- MoGraph --
-    { src: 'assets/motion/[M-2026]_Samyang-Buldak', type: 'video', category: 'motion', title: 'Samyang Buldak (2026)' },
+    { src: 'assets/graphic/[M-2026]_Everyone-is-here.mp4', type: 'image', category: 'graphic', title: 'Everyone is Here (2026)' },
+    { src: 'assets/motion/[M-2026]_Samyang-Buldak.mp4', type: 'video', category: 'motion', title: 'Samyang Buldak (2026)' },
     { src: 'assets/motion/[M-2026]_Stretch.mp4', type: 'video', category: 'motion', title: 'Stretch (2026)' },
     { src: 'assets/motion/[M-2026]_Space.mp4', type: 'video', category: 'motion', title: 'Space (2026)' },
     { src: 'assets/motion/[M-2026]_CITEC.mp4', type: 'video', category: 'motion', title: 'CITEC (2026)' },
