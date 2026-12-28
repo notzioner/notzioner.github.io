@@ -161,7 +161,6 @@
     { src: 'assets/illustration/[I-2026]_Yearbook-Theme.png', type: 'image', category: 'illustration', title: 'Yearbook Theme 2027 Proposal (2026)' },
     { src: 'assets/illustration/[I-2026]_Grad-Starter-Pack.PNG', type: 'image', category: 'illustration', title: 'Graduation Starter Pack (2026)' },
     { src: 'assets/illustration/[I-2026]_125th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: 'FSUU 125th UDAYS (2026)' },
-    { src: 'assets/illustration/[I-2026]_Pride-Month.png', type: 'image', category: 'illustration', title: 'Pride Month (2026)' },
     { src: 'assets/illustration/[I-2026]_CLAYGO.png', type: 'image', category: 'illustration', title: 'CLAYGO (2026)' },
     { src: 'assets/illustration/[I-2025]_124th-UDAYS-Invitation.png', type: 'image', category: 'illustration', title: 'FSUU 124th UDAYS (2025)' },
     { src: 'assets/illustration/[I-2025]_Back2School.png', type: 'image', category: 'illustration', title: 'Back to School (2025)' },
@@ -198,9 +197,9 @@
     { src: 'assets/motion/[M-2026]_Walk Cycle.mp4', type: 'video', category: 'motion', title: 'Walk Cycle (2026)' },
     { src: 'assets/motion/[M-2026]_Shift Weight.mp4', type: 'video', category: 'motion', title: 'Shift Weight (2026)' },
     { src: 'assets/motion/[M-2026]_Dynamic-Poses.mp4', type: 'video', category: 'motion', title: 'Dynamic Poses (2026)' },
-    { src: 'assets/motion/[M-2026]_Pendulum.mp4', type: 'video', category: 'motion', title: 'Pendulum (2026)' },
     { src: 'assets/motion/[M-2026]_Surprised-Squirrel.mp4', type: 'video', category: 'motion', title: 'Surprised Jump (2026)' },
     { src: 'assets/motion/[M-2026]_Squirrel-Jump.mp4', type: 'video', category: 'motion', title: 'Squirrel Jump (2026)' },
+    { src: 'assets/motion/[M-2026]_Pendulum.mp4', type: 'video', category: 'motion', title: 'Pendulum (2026)' },
     { src: 'assets/motion/[M-2026]_Ball-Obstacle.mp4', type: 'video', category: 'motion', title: 'Ball Obstacle (2026)' },
     { src: 'assets/motion/[M-2026]_Different Ball Bounce.mp4', type: 'video', category: 'motion', title: 'Different Ball Bounce (2026)' },
       
@@ -220,7 +219,7 @@
     { src: 'assets/motion/[M-2025]_124th-UDAYS-Opening-Ceremonies-LED.mp4', type: 'video', category: 'motion', title: 'FSUU 124th UDAYS Opening Ceremony LED (2025)' },
       
     // -- MoGraph --
-    { src: 'assets/graphic/[M-2026]_Everyone-is-here.mp4', type: 'image', category: 'graphic', title: 'Everyone is Here (2026)' },
+    { src: 'assets/motion/[M-2026]_Everyone-is-here.mp4', type: 'video', category: 'motion', title: 'Everyone is Here (2026)' },
     { src: 'assets/motion/[M-2026]_Samyang-Buldak.mp4', type: 'video', category: 'motion', title: 'Samyang Buldak (2026)' },
     { src: 'assets/motion/[M-2026]_Stretch.mp4', type: 'video', category: 'motion', title: 'Stretch (2026)' },
     { src: 'assets/motion/[M-2026]_Space.mp4', type: 'video', category: 'motion', title: 'Space (2026)' },
