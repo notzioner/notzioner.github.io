@@ -1,18 +1,18 @@
-# Miss Zelle's Creative Hub
+# Miss Zelle Creative Hub
 
-A business site by [@notzioner](https://github.com/notzioner)'s personal, school, and brand creative works.
+A business site by [@notzioner](https://github.com/notzioner)'s creative projects.
 
 ---
 
 ## 🌐 Live Site
 
-**Homepage:** [notzioner.github.io](https://notzioner.github.io)  
+**Home:** [notzioner.github.io](https://notzioner.github.io)  
 **Terms of Service:** [notzioner.github.io/terms-of-service](https://notzioner.github.io/terms-of-service)
 
 ---
 
 ## ⚙️ Made With
-- **Languages**: CSS, HTML, JavaScript
+- **Languages**: HTML, CSS, JavaScript
 - **Custom Domain**: GitHub Pages
 - **Primary Branch**: `main`
 
@@ -22,15 +22,14 @@ A business site by [@notzioner](https://github.com/notzioner)'s personal, school
 
 ```plaintext
 📦 root/
-├── index.html              # Main homepage (Creative Hub)
-├── terms-of-service.html   # Commission guidelines and terms
+├── index.html              # Main homepage
+├── terms-of-service.html   # Commission guidelines
 ├── assets/
 │   ├── css/
 │   │   ├── style.css       # Styles for Creative Hub
 │   │   └── styles2.css     # Styles for Terms of Service
 │   ├── files/
-│   │   ├── Curriculum Vitae (2018–present)
-│   │   └── Portfolio (2018–2025)
+│   │   └── Curriculum Vitae (2018–present)
 │   ├── fonts/
 │   │   └── brick.woff
 │   ├── design/            # 2021–present
@@ -56,10 +55,9 @@ A business site by [@notzioner](https://github.com/notzioner)'s personal, school
   - Animation
 - **Service**
   - Terms of Service
-  - Portfolio (Selected Works)
   - CV
-  - Project Showcase
-  - Social Media Links
+  - Selected Projects Showcase
+  - Main Social Media Links
   - Discord Server Invite
 
 ### `terms-of-service.html` – Commission Page
@@ -82,8 +80,8 @@ A business site by [@notzioner](https://github.com/notzioner)'s personal, school
 ## 📫 Contact
 
 - YouTube / Instagram / X (Twitter) / GitHub: `@notzioner`  
-- Discord Server: (https://discord.gg/vVGm2u8UGd)
+- Discord Server (Not²Hive): https://discord.gg/vVGm2u8UGd
 
 ---
 
-© 2025 Miss Zelle's Creative Hub (Date Updated: Nov 21, 2026)
+© 2025 Miss Zelle Creative Hub (Date Updated: Jan 4, 2027)
