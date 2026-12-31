@@ -48,21 +48,22 @@ A business site by [@notzioner](https://github.com/notzioner)'s creative project
 ### `index.html` – Main Site
 
 - **Home**
+  - Voice-Over Demo Reel
+  - Animation Showreel
+  - Main Social Media Links
 - **About**
+  - CV
 - **Projects**
   - Design
   - Production
   - Animation
 - **Service**
   - Terms of Service
-  - CV
-  - Selected Projects Showcase
   - Main Social Media Links
-  - Discord Server Invite
 
 ### `terms-of-service.html` – Commission Page
 
-- I. Commission Pricing  
+- I. Commission Me  
 - II. Commission Process   
 - III. Timeline and Process  
 - IV. Deliverables  
