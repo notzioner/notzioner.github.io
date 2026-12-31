@@ -48,8 +48,8 @@ A business site by [@notzioner](https://github.com/notzioner)'s creative project
 ### `index.html` – Main Site
 
 - **Home**
-  - Voice-Over Demo Reel
-  - Animation Showreel
+  - Voice-Over Demo Reel 2026 - Miss Zelle
+  - 2D/3D Animation Showreel 2026 - Miss Zelle
   - Main Social Media Links
 - **About**
   - CV
@@ -80,7 +80,7 @@ A business site by [@notzioner](https://github.com/notzioner)'s creative project
 
 ## 📫 Contact
 
-- YouTube / Instagram / X (Twitter) / GitHub: `@notzioner`  
+- YouTube / Instagram / X (Twitter) / Discord: `@notzioner`  
 - Discord Server (Not²Hive): https://discord.gg/vVGm2u8UGd
 
 ---
